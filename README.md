@@ -1,13 +1,11 @@
+holaaaa -- i'm kelly.
 
-### hola chicos
+i studied marketing at uni, panic-learned to code in 2021, then worked across dev and marketing in emerging tech until 2025.
 
-i'm one half of [studio modulo] (https://www.studiomodulo.com).
+one day, “marketer who codes” is just going to be “marketer.” i’m putting that here so i can say i told you so later.
 
-we're an independent strategy, creative and tech studio for impatient brands that want to scale fast without duct-taping a team together.
+my main baby now is OffCourt Lab, where i do brand strategy and creative work for sport, wellness and lifestyle brands.
 
-write me a note if this is you → kk@studiomodulo.com
+this is where my tools and side projects live.
 
-<br/>
-
-[website](https://www.kellykim.xyz/)<br/>
-[x](https://x.com/kellykim_xyz)<br/>
+[Portfolio](https://kellykim.xyz) · [OffCourt Lab](https://www.instagram.com/offcourtlab/) · [Instagram](https://www.instagram.com/imkellykim/) · [Padel Instagram](https://www.instagram.com/kellykimpadel/) · [LinkedIn](https://www.linkedin.com/in/kellyswkim/)

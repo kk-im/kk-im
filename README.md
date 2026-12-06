@@ -8,8 +8,8 @@ my main baby now is [OffCourt Lab](https://www.instagram.com/offcourtlab/), wher
 
 this is where my tools and side projects live.
 
-[portfolio](https://kellykim.xyz)/
-[ig](https://www.instagram.com/imkellykim/)/
-[padel alter ego ig](https://www.instagram.com/kellykimpadel/)/
-[x](https://x.com/kellykim_xyz)/
+[portfolio](https://kellykim.xyz) /
+[ig](https://www.instagram.com/imkellykim/) /
+[padel alter ego ig](https://www.instagram.com/kellykimpadel/) /
+[x](https://x.com/kellykim_xyz) /
 [linkedin](https://www.linkedin.com/in/kellyswkim/)
